@@ -1,0 +1,32 @@
+# Environment variables & secrets
+.env
+
+# SQLite & Data files
+*.db
+*.db-journal
+data.json
+
+# Custom user banner uploads
+banners/*
+!banners/.gitkeep
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+.DS_Store
+

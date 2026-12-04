@@ -1,0 +1,5 @@
+{
+  "name": "NeverMore Bot Console & Simulator",
+  "description": "Interactive command center, configuration dashboard, automod filter engine, antinuke security shield, and live Discord slash/prefix command simulator for the NeverMore Moderation & Welcome Discord Bot.",
+  "requestFramePermissions": []
+}
